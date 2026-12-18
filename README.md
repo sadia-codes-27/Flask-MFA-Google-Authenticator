@@ -1,4 +1,4 @@
-# Multi-Factor Authentication (MFA) Web App with Google Authenticator
+Multi-Factor Authentication (MFA) Web App with Google Authenticator
 
 Topic: Two-Factor Authentication (2FA / TOTP) Security System  
 Author: Sadia Akter  
